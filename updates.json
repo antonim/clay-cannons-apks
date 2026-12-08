@@ -1,0 +1,14 @@
+{
+  "controller": {
+    "versionCode": 7,
+    "versionName": "0.3.3",
+    "ref": "103399a85e5dbdd787f79307ee1870c6d1cc3287",
+    "sha256": "a3d7a7dfc1b5883c41355cbc53c3b5e6efb8c0f115628edd3dfbf560ad165199"
+  },
+  "tv": {
+    "versionCode": 7,
+    "versionName": "0.3.3",
+    "ref": "103399a85e5dbdd787f79307ee1870c6d1cc3287",
+    "sha256": "c32bf427e082026cec133c3c12bc92d87e06ff1bcb8bad709856b4a4c2d956ea"
+  }
+}
