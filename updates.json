@@ -1,14 +1,14 @@
 {
   "controller": {
-    "versionCode": 10,
-    "versionName": "0.6.0",
-    "ref": "4b893c08cd9420bc6216cd60df55575d8d5d14db",
-    "sha256": "54a98e43cfff94e544c98163c9af014c24905636ba880dd9cdc84abf25eee5a9"
+    "versionCode": 12,
+    "versionName": "0.7.0",
+    "ref": "2be4baf2e231825a099c47a2bfdbffae8a29b19f",
+    "sha256": "f40d35cb2cea2733667020a8dfe176edc0796fd27438535ad02f01e846d27087"
   },
   "tv": {
-    "versionCode": 11,
-    "versionName": "0.6.1",
-    "ref": "4b893c08cd9420bc6216cd60df55575d8d5d14db",
-    "sha256": "e864d00af1bdb4a1d9f37150f489da757d71b22bd8858ca0f77a9c98c82d4973"
+    "versionCode": 12,
+    "versionName": "0.7.0",
+    "ref": "2be4baf2e231825a099c47a2bfdbffae8a29b19f",
+    "sha256": "f754c86df57c3b07b53b023599e941c44005be2bd8a4c09055fcaabf16584fa0"
   }
 }
